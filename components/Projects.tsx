@@ -18,7 +18,11 @@ const PAGE_SIZE = 7;
 // Some projects have no reachable site (e.g. domain without DNS): no button then.
 const hasLive = (p: Project) => Boolean(p.live) && p.live !== "#";
 const liveLabel = (p: Project) =>
-  p.live.includes(".apk") ? "Get APK" : p.category === "mobile" ? "Live / Download" : "Live Site";
+  p.live.includes(".apk")
+    ? "Get APK"
+    : p.live.includes("play.google.com")
+      ? "Google Play"
+      : p.category === "mobile" ? "Live / Download" : "Live Site";
 
 export default function Projects() {
   const sectionRef = useRef<HTMLElement | null>(null);

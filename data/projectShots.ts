@@ -20,6 +20,22 @@ export const projectShots: Record<string, { desktop: string[]; mobile?: string }
     desktop: ["/images/projects/smart-cse.png"],
     mobile: "/images/projects/shots/smart-cse-m.webp",
   },
+  "cliqbari": {
+    desktop: ["/images/projects/shots/cliqbari.webp", "/images/projects/shots/cliqbari-2.webp", "/images/projects/shots/cliqbari-3.webp"],
+    mobile: "/images/projects/shots/cliqbari-m.webp",
+  },
+  "sms-carry": {
+    desktop: ["/images/projects/shots/sms-carry.webp", "/images/projects/shots/sms-carry-2.webp", "/images/projects/shots/sms-carry-3.webp"],
+    mobile: "/images/projects/shots/sms-carry-m.webp",
+  },
+  "metabari-client": {
+    desktop: ["/images/projects/shots/metabari.webp", "/images/projects/shots/metabari-2.webp", "/images/projects/shots/metabari-3.webp"],
+    mobile: "/images/projects/shots/metabari-client-m.webp",
+  },
+  "metabari-vendor": {
+    desktop: ["/images/projects/shots/metabari.webp", "/images/projects/shots/metabari-2.webp", "/images/projects/shots/metabari-3.webp"],
+    mobile: "/images/projects/shots/metabari-vendor-m.webp",
+  },
   "alokito-telecom": {
     desktop: ["/images/projects/shots/alokito-telecom-2.webp", "/images/projects/shots/alokito-telecom-3.webp", "/images/projects/shots/alokito-telecom-4.webp"],
     mobile: "/images/projects/shots/alokito-telecom-m.webp",

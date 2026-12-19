@@ -100,7 +100,9 @@ export default async function ProjectDetailsPage({
 
   const liveLabel = project.live.includes(".apk")
     ? "Download APK"
-    : isMobile
+    : project.live.includes("play.google.com")
+      ? "Get it on Google Play"
+      : isMobile
       ? "Live / Download"
       : "Live Preview";
 
