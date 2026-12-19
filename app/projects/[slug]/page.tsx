@@ -94,6 +94,7 @@ export default async function ProjectDetailsPage({
       href: project.github?.frontend,
     },
     { label: "App Code", href: project.github?.app },
+    { label: "Admin Panel Code", href: project.github?.admin },
     { label: "Backend Code", href: project.github?.backend },
     { label: "Socket.io Code", href: project.github?.socket },
   ].filter((repo): repo is { label: string; href: string } => Boolean(repo.href));

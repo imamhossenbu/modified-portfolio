@@ -3,6 +3,7 @@ export type ProjectCategory = "frontend" | "fullstack" | "mobile" | "landing" | 
 export type ProjectGithub = {
   frontend?: string;
   backend?: string;
+  admin?: string;
   socket?: string;
   app?: string;
 };
@@ -73,6 +74,34 @@ export const projects: Project[] = [
     featured: true,
   },
   // Office products (Clickbari / MetaBari). Their repos are private, so no code links.
+  {
+    id: 24,
+    slug: "lawsboi",
+    title: "Lawsboi",
+    category: "fullstack",
+    type: "Full Stack Legal Platform + AI Assistant",
+    shortDescription:
+      "Bangladesh's laws, sections and Supreme Court judgments in one searchable library, with Lexi, an AI assistant that answers from the sources.",
+    description:
+      "Lawsboi is a live legal research platform for Bangladesh. The reader site holds more than 1,300 laws (over 36,000 sections, with their Orders and Rules) and 352 Supreme Court judgments with citations, searched with Postgres full-text search and shown in English and Bangla. Lexi, the AI assistant, answers questions in Bangla or English from the matching sections and judgments only and cites them, within each plan's monthly allowance. Readers sign up with an emailed code, save laws and judgments, download or print acts, open support tickets and subscribe through bKash or Nagad, which the team verifies. A separate admin panel lets the team edit, translate and publish the library, answer tickets, manage plans, announcements and feature flags, with roles, per-action permissions and an audit log.",
+    image: "/images/projects/covers/lawsboi.webp",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Express 5", "Supabase Postgres", "Google Gemini", "Backblaze B2"],
+    features: [
+      "1,300+ laws, 36,000+ sections and 352 Supreme Court judgments with full-text search",
+      "Lexi AI assistant: answers in Bangla or English from the matching sections and judgments, with citations",
+      "Every section linked to the judgments that interpret it; PDF download, print and share",
+      "Accounts with emailed codes, JWT access tokens and rotating refresh tokens",
+      "Plans with bKash/Nagad checkout by transaction id, team verification, subscriptions and refunds",
+      "Support tickets with private attachments and email replies",
+      "Admin panel with roles, per-action permissions, content editing, translations and an audit log",
+      "English and Bangla throughout",
+    ],
+    live: "https://lawsboi.com",
+    github: {
+      backend: "https://github.com/imamhossenbu/lawsboi-backend",
+    },
+    featured: true,
+  },
   {
     id: 20,
     slug: "cliqbari",
@@ -166,6 +195,35 @@ export const projects: Project[] = [
     ],
     live: "https://play.google.com/store/apps/details?id=com.metabari.vendor",
     github: {},
+  },
+  {
+    id: 25,
+    slug: "edupro-lms",
+    title: "EduPro LMS",
+    category: "fullstack",
+    type: "Multi-tenant SaaS LMS + AI",
+    shortDescription:
+      "A multi-tenant LMS for schools and coaching centres: courses, live classes, quizzes, certificates and payments, with Gemini drafting course outlines.",
+    description:
+      "EduPro lets a school or coaching centre run its whole academy online. Each institution gets its own admin panel and public academy site on a subdomain or its own domain, and a separate owner console manages institutions, subscriptions, invoices, plans and custom domains. Teachers build courses with modules and rich-text lessons, upload videos and files to Cloudinary, run live classes with attendance, set quizzes and assignments, and issue PDF certificates that anyone can verify by QR code. Students enrol and pay through SSLCommerz, with coupons and PDF invoices. Google Gemini, with Groq as a fallback, drafts a full course outline or quiz questions from a topic, which the instructor reviews and adds in one click. The NestJS backend uses Prisma and PostgreSQL with role-based access, SSE streaming, analytics and audit logs.",
+    image: "/images/projects/covers/edupro-lms.webp",
+    tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "NestJS", "Prisma", "PostgreSQL", "Google Gemini", "SSLCommerz", "Cloudinary"],
+    features: [
+      "Multi-tenant: an admin panel and academy site per institution, plus an owner console for plans and billing",
+      "Course studio with modules, TipTap rich-text lessons and Cloudinary media uploads",
+      "AI syllabus and quiz generator (Gemini with Groq fallback), added to a course in one click",
+      "Live classes with attendance, quizzes, assignments and video progress tracking",
+      "PDF certificates with public QR verification",
+      "SSLCommerz checkout, coupons and PDF invoices",
+      "Role-based access, analytics, announcements and audit logs",
+    ],
+    live: "https://lms-website-khaki-chi.vercel.app",
+    github: {
+      frontend: "https://github.com/imamhossenbu/lms-website",
+      admin: "https://github.com/imamhossenbu/lms-admin-panel",
+      backend: "https://github.com/imamhossenbu/lms-backend",
+    },
+    featured: true,
   },
   {
     id: 1,
