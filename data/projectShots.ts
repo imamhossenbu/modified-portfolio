@@ -44,6 +44,10 @@ export const projectShots: Record<string, { desktop: string[]; mobile?: string }
     desktop: ["/images/projects/shots/metabari.webp", "/images/projects/shots/metabari-2.webp", "/images/projects/shots/metabari-3.webp"],
     mobile: "/images/projects/shots/metabari-vendor-m.webp",
   },
+  "fuel-ops-center": {
+    desktop: ["/images/projects/shots/fuel-ops-center.webp", "/images/projects/shots/fuel-ops-center-2.webp", "/images/projects/shots/fuel-ops-center-3.webp", "/images/projects/shots/fuel-ops-center-4.webp"],
+    mobile: "/images/projects/shots/fuel-ops-center-m.webp",
+  },
   "alokito-telecom": {
     desktop: ["/images/projects/shots/alokito-telecom-2.webp", "/images/projects/shots/alokito-telecom-3.webp", "/images/projects/shots/alokito-telecom-4.webp"],
     mobile: "/images/projects/shots/alokito-telecom-m.webp",

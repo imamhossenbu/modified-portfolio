@@ -75,6 +75,37 @@ export const projects: Project[] = [
     },
     featured: true,
   },
+  // BUP CSE Fest 2026 Hackathon Finals. Runs locally with Docker Compose and the repo is private, so no live or code link yet.
+  {
+    id: 26,
+    slug: "fuel-ops-center",
+    title: "Fuel Ops Center",
+    category: "fullstack",
+    type: "Decision-Support Platform: Forecasting, Risk Simulation & Optimization",
+    shortDescription:
+      "A control desk for a fuel supply network: it forecasts demand, estimates stockout risk, recommends shipments with reasons, and keeps working when its data source goes down.",
+    description:
+      "Fuel Ops Center was built for the BUP CSE Fest 2026 Hackathon Finals, against a provided fuel supply simulator with depots, stations, routes and injected crises. The intelligence runs as a four-step pipeline on every simulated tick. First, a demand forecaster predicts the next 12 hours for each station and fuel: it starts from the station's daily demand pattern and corrects it with a level that it learns online from every new observation (an exponentially weighted average of observed versus expected demand), so it adapts within a few ticks when demand shifts. A z-score on that level flags surges as anomalies. Second, a Monte Carlo simulation runs 300 possible futures per station and fuel to estimate the chance of running dry and the litres customers would miss. Third, a linear-programming optimizer (SciPy's HiGHS solver), with a greedy heuristic as fallback, chooses shipments that cut the most risk within depot stock, dispatch capacity, route limits and tank space. Fourth, each recommendation is explained with its evidence: risk before and after, the alternatives considered, the signals behind it, and a human-review flag when the forecast is uncertain. An operator approves or rejects, or sends shipments by hand, and every decision is stored in Postgres. An optional situation briefing is written by Claude, with a template fallback when no key is set. The React dashboard shows the network live, with trucks moving along their routes, and an admin panel can pause time, inject crises and software faults, or take the simulator offline to show the platform serving its last snapshot and recovering by itself. In a 48-hour combined-crisis test the platform kept 99.2% of demand served, against 40% with no action; the optimizer and the greedy heuristic scored the same on this small network.",
+    image: "/images/projects/covers/fuel-ops-center.webp",
+    tech: ["React 19", "TypeScript", "Vite", "Motion", "Recharts", "FastAPI", "Python", "NumPy", "SciPy (HiGHS)", "Claude API", "PostgreSQL", "Docker Compose", "Prometheus", "Grafana"],
+    features: [
+      "Demand forecasting per station and fuel: a daily pattern corrected by a level learned online from each new observation, with a confidence score",
+      "Anomaly detection: a z-score on the learned demand level flags surges (a ×1.8 spike was caught within a few ticks)",
+      "Stockout risk from a 300-path Monte Carlo simulation over the next 12 hours, giving probability, expected unmet litres and time to run dry",
+      "Shipment recommendations from a linear program (HiGHS), with a greedy fallback, split to fit route limits",
+      "Explainable decisions: risk and unmet demand before and after, alternatives, signals, and a human-review flag when confidence is low",
+      "Honest evaluation: no action vs greedy vs optimizer on the same crisis, 40% vs 99.2% of demand served",
+      "Optional AI situation briefing written by Claude, with a template fallback",
+      "Resilience: retries with backoff, a circuit breaker and a degraded mode that serves the last snapshot and recovers on its own",
+      "Idempotent shipment submission, so a retry after a timeout never sends fuel twice",
+      "Live network map with moving trucks, manual shipments, and builders for custom crisis events and software faults",
+      "Admin panel with outage control, an activity log and the simulator's audit trail; responsive with a drawer menu on phones",
+      "Prometheus metrics, Grafana dashboards and alerts, a k6 load test (0% errors, p95 6.6 ms) and a GitHub Actions pipeline",
+    ],
+    live: "",
+    github: {},
+    featured: true,
+  },
   // Office products (Clickbari / MetaBari). Their repos are private, so no code links.
   {
     id: 24,
