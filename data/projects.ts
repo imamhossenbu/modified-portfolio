@@ -29,7 +29,6 @@ export const projectCategories = [
   { label: "Full Stack", value: "fullstack" },
   { label: "Mobile App", value: "mobile" },
   { label: "Landing Page", value: "landing" },
-  { label: "AI", value: "ai" },
 ];
 
 export const projects: Project[] = [
@@ -478,38 +477,6 @@ export const projects: Project[] = [
       frontend: "https://github.com/imamhossenbu/travel-website",
     },
     featured: false,
-  },
-  {
-    id: 9,
-    slug: "ai-chatbot",
-    title: "AI Chatbot",
-    category: "ai",
-    type: "AI Web Application",
-    shortDescription:
-      "Intelligent chatbot powered by LLaMA with real-time web search.",
-    description:
-      "A smart AI chatbot built with Next.js and powered by the LLaMA API. Users can have natural conversations with the AI, which can also perform real-time web searches to answer questions with up-to-date information.",
-    image: "/images/projects/covers/ai-chatbot.webp",
-    tech: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "LLaMA API",
-      "Web Search API",
-    ],
-    features: [
-      "Natural language conversations with LLaMA AI",
-      "Real-time web search for up-to-date answers",
-      "Chat history within session",
-      "Clean and minimal chat UI",
-      "Typing indicator and smooth message rendering",
-      "Fully responsive design",
-    ],
-    live: "https://llm-frontend-ten.vercel.app",
-    github: {
-      frontend: "https://github.com/imamhossenbu/llm-frontend",
-    },
-    featured: true,
   },
   {
     id: 10,

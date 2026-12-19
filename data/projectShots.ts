@@ -40,10 +40,6 @@ export const projectShots: Record<string, { desktop: string[]; mobile?: string }
     desktop: ["/images/projects/shots/alokito-telecom-2.webp", "/images/projects/shots/alokito-telecom-3.webp", "/images/projects/shots/alokito-telecom-4.webp"],
     mobile: "/images/projects/shots/alokito-telecom-m.webp",
   },
-  "ai-chatbot": {
-    desktop: ["/images/projects/shots/ai-chatbot.webp"],
-    mobile: "/images/projects/shots/ai-chatbot-m.webp",
-  },
   "bu-cse": {
     desktop: ["/images/projects/shots/bu-cse.webp", "/images/projects/shots/bu-cse-2.webp", "/images/projects/shots/bu-cse-3.webp", "/images/projects/shots/bu-cse-4.webp"],
     mobile: "/images/projects/shots/bu-cse-m.webp",
