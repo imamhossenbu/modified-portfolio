@@ -185,6 +185,19 @@ export default async function ProjectDetailsPage({
               </a>
             )}
 
+            {project.demos?.map((demo) => (
+              <a
+                key={demo.href}
+                href={demo.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hero-x-btn is-primary"
+              >
+                <span>{demo.label}</span>
+                <ExternalLink size={16} />
+              </a>
+            ))}
+
             {repos.map((repo) => (
               <a
                 key={repo.label}

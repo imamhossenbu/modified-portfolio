@@ -163,6 +163,18 @@ export default function Projects() {
                       <ExternalLink size={14} />
                     </a>
                   )}
+                  {current.demos?.map((demo) => (
+                    <a
+                      key={demo.href}
+                      href={demo.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hero-x-btn"
+                    >
+                      <span>{demo.label}</span>
+                      <ExternalLink size={14} />
+                    </a>
+                  ))}
                 </div>
 
                 <ul>

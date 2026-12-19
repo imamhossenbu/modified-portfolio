@@ -20,6 +20,8 @@ export type Project = {
   tech: string[];
   features: string[];
   live: string;
+  /** Other live parts of the product, shown as extra buttons next to the main live link. */
+  demos?: { label: string; href: string }[];
   github: ProjectGithub;
   featured?: boolean;
 };
@@ -218,6 +220,7 @@ export const projects: Project[] = [
       "Role-based access, analytics, announcements and audit logs",
     ],
     live: "https://edupro-website.vercel.app",
+    demos: [{ label: "Academy & Courses", href: "https://edupro-academy-ten.vercel.app" }],
     github: {
       frontend: "https://github.com/imamhossenbu/lms-website",
       admin: "https://github.com/imamhossenbu/lms-admin-panel",
