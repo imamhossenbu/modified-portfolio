@@ -25,7 +25,7 @@ export const projectShots: Record<string, { desktop: string[]; mobile?: string }
     mobile: "/images/projects/shots/lawsboi-m.webp",
   },
   "edupro-lms": {
-    desktop: ["/images/projects/shots/edupro-lms.webp", "/images/projects/shots/edupro-lms-2.webp"],
+    desktop: ["/images/projects/shots/edupro-lms.webp", "/images/projects/shots/edupro-lms-2.webp", "/images/projects/shots/edupro-lms-3.webp", "/images/projects/shots/edupro-lms-4.webp", "/images/projects/shots/edupro-lms-5.webp"],
     mobile: "/images/projects/shots/edupro-lms-m.webp",
   },
   "cliqbari": {

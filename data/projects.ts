@@ -217,7 +217,7 @@ export const projects: Project[] = [
       "SSLCommerz checkout, coupons and PDF invoices",
       "Role-based access, analytics, announcements and audit logs",
     ],
-    live: "https://lms-website-khaki-chi.vercel.app",
+    live: "https://edupro-website.vercel.app",
     github: {
       frontend: "https://github.com/imamhossenbu/lms-website",
       admin: "https://github.com/imamhossenbu/lms-admin-panel",
