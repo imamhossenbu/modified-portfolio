@@ -7,7 +7,7 @@ import BrowserFrame from "@/components/BrowserFrame";
 
 type ProjectGalleryProps = {
   title: string;
-  /** Desktop screenshots, first one is the cover. */
+  /** First one is the cover (a device mock-up, shown without browser chrome), then desktop screenshots. */
   shots: string[];
   /** Optional phone-sized screenshot, shown in a device frame. */
   mobile?: string;
@@ -49,7 +49,7 @@ export default function ProjectGallery({
   return (
     <div className={`gallery ${mobile ? "has-phone" : ""}`}>
       <div className="gallery-main">
-        <BrowserFrame url={url}>
+        <BrowserFrame url={url} bare={active === 0}>
           {shots.map((shot, index) => (
             <Image
               key={shot}

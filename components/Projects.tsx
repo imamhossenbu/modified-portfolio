@@ -6,14 +6,19 @@ import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowUpRight, ExternalLink, Plus } from "lucide-react";
-import { projectCategories, projects } from "@/data/projects";
+import { projectCategories, projects, type Project } from "@/data/projects";
 import SectionHead from "@/components/SectionHead";
-import BrowserFrame, { displayHost } from "@/components/BrowserFrame";
+import BrowserFrame from "@/components/BrowserFrame";
 import { useReveal } from "@/components/motion/useReveal";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const PAGE_SIZE = 7;
+
+// Some projects have no reachable site (e.g. domain without DNS): no button then.
+const hasLive = (p: Project) => Boolean(p.live) && p.live !== "#";
+const liveLabel = (p: Project) =>
+  p.live.includes(".apk") ? "Get APK" : p.category === "mobile" ? "Live / Download" : "Live Site";
 
 export default function Projects() {
   const sectionRef = useRef<HTMLElement | null>(null);
@@ -113,7 +118,7 @@ export default function Projects() {
         <div className="proj">
           {/* Sticky live preview (desktop): swaps as rows are hovered or scrolled */}
           <aside className="proj-preview" data-reveal>
-            <BrowserFrame url={current ? displayHost(current.live) : undefined}>
+            <BrowserFrame bare>
               {displayedProjects.map((project, index) => (
                 <Image
                   key={project.id}
@@ -143,17 +148,17 @@ export default function Projects() {
                     <span>View Details</span>
                     <ArrowUpRight size={15} />
                   </Link>
-                  <a
-                    href={current.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hero-x-btn"
-                  >
-                    <span>
-                      {current.category === "mobile" ? "Get APK" : "Live Site"}
-                    </span>
-                    <ExternalLink size={14} />
-                  </a>
+                  {hasLive(current) && (
+                    <a
+                      href={current.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hero-x-btn"
+                    >
+                      <span>{liveLabel(current)}</span>
+                      <ExternalLink size={14} />
+                    </a>
+                  )}
                 </div>
 
                 <ul>
@@ -181,7 +186,7 @@ export default function Projects() {
                   tabIndex={-1}
                   aria-hidden="true"
                 >
-                  <BrowserFrame url={displayHost(project.live)}>
+                  <BrowserFrame bare>
                     <Image
                       src={project.image}
                       alt=""
@@ -212,17 +217,17 @@ export default function Projects() {
                       <span>View Details</span>
                       <ArrowUpRight size={15} />
                     </Link>
-                    <a
-                      href={project.live}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hero-x-btn"
-                    >
-                      <span>
-                        {project.category === "mobile" ? "Get APK" : "Live Site"}
-                      </span>
-                      <ExternalLink size={14} />
-                    </a>
+                    {hasLive(project) && (
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hero-x-btn"
+                      >
+                        <span>{liveLabel(project)}</span>
+                        <ExternalLink size={14} />
+                      </a>
+                    )}
                   </div>
                 </div>
 

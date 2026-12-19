@@ -42,7 +42,7 @@ export const projects: Project[] = [
     shortDescription: "Stellar Way — E-Commerce & Delivery Platform",
     description:
       "A full-featured e-commerce and delivery management platform built with **Next.js 16**, featuring real-time order tracking, live rider messaging, rider application management, and a comprehensive admin dashboard.",
-    image: "/images/projects/shots/savory-nest.webp",
+    image: "/images/projects/covers/savory-nest.webp",
     tech: [
       "Next.js",
       "MongoDB",
@@ -95,7 +95,7 @@ export const projects: Project[] = [
       "Modern house selling website with animations and theme system.",
     description:
       "SellPoint is a modern full-stack e-commerce management platform where the admin can manage products, users, and orders through a powerful dashboard. The website includes real-time chat using Socket.io for instant communication, subscription management for premium services, authentication, and an intuitive user interface for seamless buying and selling experiences.",
-    image: "/images/projects/shots/sell-point.webp",
+    image: "/images/projects/covers/sell-point.webp",
     tech: [
       "Next.js",
       "MongoDB",
@@ -132,7 +132,7 @@ export const projects: Project[] = [
       "Complete CSE department management system for students, teachers & admin.",
     description:
       "A comprehensive academic management platform for the CSE department. Students can track attendance, results, and class schedules. Teachers manage courses, mark attendance, and publish grades. Admins oversee the entire department with analytics, user approvals, and notice management.",
-    image: "/images/projects/smart-cse.png",
+    image: "/images/projects/covers/smart-cse.webp",
     tech: [
       "Next.js",
       "TypeScript",
@@ -167,7 +167,7 @@ export const projects: Project[] = [
       "Image uploads via Cloudinary",
       "Admin analytics dashboard with department-wide stats",
     ],
-    live: "https://smart-cse-three.vercel.app",
+    live: "https://smart-cse-seven.vercel.app",
     github: {
       frontend: "https://github.com/dev-cuisine/smart-cse-frontend",
       backend: "https://github.com/dev-cuisine/smart-cse-server",
@@ -184,7 +184,7 @@ export const projects: Project[] = [
       "Quesheet management system for Betar Barishal — organize, track, and print program cue sheets.",
     description:
       "A comprehensive quesheet management platform built for Betar Barishal. Users can create, edit, organize, and print program cue sheets with ease. The app supports drag-and-drop reordering of cue items, Bangla calendar integration for scheduling, real-time editing via contenteditable fields, and print-ready export. Firebase handles authentication and data persistence, making the system fast and reliable for daily broadcast operations.",
-    image: "/images/projects/equesheet.png",
+    image: "/images/projects/covers/betar-quesheet.webp",
     tech: [
       "React",
       "TypeScript",
@@ -216,7 +216,7 @@ export const projects: Project[] = [
       "Alert and confirmation dialogs via SweetAlert2",
       "Offline-capable storage with localforage",
     ],
-    live: "https://equesheet.com",
+    live: "", // betar-demo.vercel.app: blank page (Firebase invalid API key),
     github: {},
     featured: false,
   },
@@ -230,7 +230,7 @@ export const projects: Project[] = [
       "Modern company website for a UI/UX design agency with cinematic GSAP animations.",
     description:
       "A sleek, high-performance company website built for DesignFixter, a UI/UX design agency. The site showcases the agency's services, portfolio, team, and process through fluid scroll-based animations powered by GSAP. Built with Next.js and TypeScript for performance and scalability, styled with Tailwind CSS for a sharp, modern aesthetic. Every section is crafted to reflect the agency's design-forward identity — from animated hero transitions to smooth page reveals.",
-    image: "/images/projects/designfixter.png",
+    image: "/images/projects/covers/designfixter.webp",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP"],
     features: [
       "Animated hero section with GSAP scroll-triggered transitions",
@@ -244,7 +244,7 @@ export const projects: Project[] = [
       "SEO-optimized with Next.js App Router",
       "Performance-first architecture with static generation",
     ],
-    live: "https://designfixter.com",
+    live: "", // designfixter.com: no DNS yet,
     github: {},
     featured: false,
   },
@@ -258,7 +258,7 @@ export const projects: Project[] = [
       "A modern e-commerce platform with cart, checkout, ratings, and admin dashboard.",
     description:
       "A responsive full-stack e-commerce platform built with Next.js 16. Customers can browse products, manage their cart, and complete checkout. Admins get a dedicated dashboard with analytics charts, product management, and order oversight — all wrapped in smooth Framer Motion animations.",
-    image: "/images/projects/shots/seoul-mirage.webp",
+    image: "/images/projects/covers/seoul-mirage.webp",
     tech: [
       "Next.js",
       "Tailwind CSS",
@@ -303,7 +303,7 @@ export const projects: Project[] = [
       "Professional cybersecurity company website with modern UI.",
     description:
       "A clean and professional company website for CyberFixter, a cybersecurity services firm. Built with Next.js and TypeScript, it showcases the company's services, expertise, team, and client testimonials with a sleek dark-themed UI.",
-    image: "/images/projects/cyberfixter.png",
+    image: "/images/projects/covers/cyberfixter.webp",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP"],
     features: [
       "Hero section with company tagline and CTA",
@@ -315,7 +315,7 @@ export const projects: Project[] = [
       "Fully responsive dark-themed design",
       "Smooth page transitions and animations",
     ],
-    live: "https://www.cyberfixter.com",
+    live: "", // cyberfixter.com: no DNS yet,
     github: {},
     featured: false,
   },
@@ -329,7 +329,7 @@ export const projects: Project[] = [
       "A clean travel landing page showcasing destinations and packages.",
     description:
       "Hero Travel is a static travel landing page built with HTML and Tailwind CSS. It highlights popular destinations and travel packages with a clean layout, smooth design, and fully responsive structure.",
-    image: "/images/projects/shots/hero-travel.webp",
+    image: "/images/projects/covers/hero-travel.webp",
     tech: ["HTML", "Tailwind CSS"],
     features: [
       "Hero section with travel CTA",
@@ -354,7 +354,7 @@ export const projects: Project[] = [
       "Intelligent chatbot powered by LLaMA with real-time web search.",
     description:
       "A smart AI chatbot built with Next.js and powered by the LLaMA API. Users can have natural conversations with the AI, which can also perform real-time web searches to answer questions with up-to-date information.",
-    image: "/images/projects/shots/ai-chatbot.webp",
+    image: "/images/projects/covers/ai-chatbot.webp",
     tech: [
       "Next.js",
       "TypeScript",
@@ -386,7 +386,7 @@ export const projects: Project[] = [
       "Official department website for BU CSE with smooth animations and modern UI.",
     description:
       "A modern and responsive frontend website for the BU CSE department. Built with React and Vite, it showcases department info, faculty, courses, and student stats with smooth Framer Motion animations, Lottie illustrations, and an elegant UI.",
-    image: "/images/projects/shots/bu-cse.webp",
+    image: "/images/projects/covers/bu-cse.webp",
     tech: [
       "React",
       "Vite",
@@ -425,7 +425,7 @@ export const projects: Project[] = [
       "A full-stack pet adoption platform with payments, maps, and admin dashboard.",
     description:
       "PeddyCare is a full-stack pet adoption platform where users can browse adoptable pets, submit adoption requests, and donate via Stripe. It features Firebase authentication, an interactive map to find nearby shelters, a rich text editor for pet descriptions, and a full admin dashboard to manage pets and users.",
-    image: "/images/projects/shots/peddycare.webp",
+    image: "/images/projects/covers/peddycare.webp",
     tech: [
       "React",
       "Vite",
@@ -478,7 +478,7 @@ export const projects: Project[] = [
       "A elegant interior design company website with portfolio and contact form.",
     description:
       "Rinterio is a static interior design company website built with HTML and Tailwind CSS. It showcases commercial and residential design services, portfolio work, team stats, work process, blog articles, and a contact form — all with a clean and modern layout.",
-    image: "/images/projects/shots/rinterio.webp",
+    image: "/images/projects/covers/rinterio.webp",
     tech: ["HTML", "Tailwind CSS", "DaisyUI", "Font Awesome"],
     features: [
       "Hero section with booking CTA",
@@ -507,7 +507,7 @@ export const projects: Project[] = [
       "Modern portfolio and company website for a freelance developer.",
     description:
       "DevFixter is a clean and modern personal portfolio and company website for a freelance developer. Built with Next.js and TypeScript, it highlights skills, projects, services, and client testimonials with smooth GSAP animations and a sleek professional UI.",
-    image: "/images/projects/devfixter.png",
+    image: "/images/projects/covers/devfixter.webp",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP"],
     features: [
       "Hero section with developer tagline and CTA",
@@ -521,7 +521,7 @@ export const projects: Project[] = [
       "Smooth scroll animations with GSAP",
       "Fully responsive design",
     ],
-    live: "https://www.devfixter.com",
+    live: "", // devfixter.com: no DNS yet,
     github: {},
     featured: true,
   },
@@ -535,7 +535,7 @@ export const projects: Project[] = [
       "An eco-tourism and nature exploration website with Firebase auth.",
     description:
       "EcoExplorer is a nature and eco-tourism frontend website built with React and Vite. It features Firebase authentication, animated typed text, swiper carousels, and a clean responsive UI built with Tailwind CSS and DaisyUI.",
-    image: "/images/projects/shots/eco-explorer.webp",
+    image: "/images/projects/covers/eco-explorer.webp",
     tech: [
       "React",
       "Vite",
@@ -576,7 +576,7 @@ export const projects: Project[] = [
       "A full-stack service review platform with auth, CRUD, and search.",
     description:
       "HonestView is a full-stack service review application where users can browse, add, and manage services, post reviews, and interact with the platform securely. It features Firebase authentication, JWT-protected API routes, pagination, and smooth Framer Motion animations.",
-    image: "/images/projects/shots/honestview.webp",
+    image: "/images/projects/covers/honestview.webp",
     tech: [
       "React",
       "Tailwind CSS",
@@ -619,7 +619,7 @@ export const projects: Project[] = [
       "A React-based gadget e-commerce platform with cart, wishlist, and purchase flow.",
     description:
       "GadgetHeaven is a frontend e-commerce platform for browsing and purchasing the latest gadgets. Built with React and Vite, it features category-based product filtering, cart and wishlist management with local storage persistence, price sorting, and a purchase confirmation modal.",
-    image: "/images/projects/shots/gadget-heaven.webp",
+    image: "/images/projects/covers/gadget-heaven.webp",
     tech: [
       "React",
       "Vite",
@@ -729,36 +729,38 @@ export const projects: Project[] = [
     slug: "alokito-telecom",
     title: "Alokito Telecom",
     category: "mobile",
-    type: "Flutter Telecom & Fintech App",
+    type: "Flutter App + Node.js Backend",
     shortDescription:
-      "Modern telecom drive offer, automated MFS wallet top-up & KYC mobile application for Bangladesh.",
+      "Drive offers, recharge and an auto-verified bKash/Nagad wallet for every Bangladeshi SIM: Flutter app, TypeScript backend and a landing site.",
     description:
-      "Alokito Telecom is a high-performance Flutter mobile application engineered for telecom drive offers, internet/minute pack purchases, automated MFS wallet top-ups (bKash, Nagad, Rocket, Upay), and live order tracking across Bangladesh. Built with Material 3 design and bilingual localization (Bangla & English), it features smart NID KYC verification with local Tesseract OCR, secure 4-digit PIN authentication with 2FA OTP, tap-to-reveal privacy balance card, real-time prayer times schedule, and automated SMS listener TrxID matching for instant zero-wait wallet recharges.",
-    image: "/images/projects/alokito-telecom.png",
+      "Alokito Telecom is a live telecom and wallet product for Bangladesh, built end to end: a bilingual (Bangla/English) Flutter customer app, a Node.js + TypeScript backend on MongoDB, an admin app and a Next.js landing site. Customers top up a wallet by sending money through bKash, Nagad, Rocket or Upay and entering the TrxID; an SMS listener on the receiving phone forwards payment messages, and the backend matches TrxID and amount to credit the wallet automatically. From the wallet they buy internet and minute packs or recharge any of the five operators, every purchase confirmed with a PIN. Orders move through a tracked pipeline with automatic refunds on failure, admins are alerted over Socket.IO and Telegram, and customers can delete their own account, which erases personal data while keeping anonymised financial records.",
+    image: "/images/projects/alokito-telecom.webp",
     tech: [
       "Flutter",
       "Dart",
       "Provider",
-      "REST API",
-      "OCR (Tesseract)",
-      "Material 3",
-      "MFS Integration",
-      "Bilingual (BN/EN)",
-      "Secure Storage",
+      "Node.js",
+      "Express",
+      "TypeScript",
+      "MongoDB",
+      "Redis / BullMQ",
+      "Socket.IO",
+      "Next.js",
     ],
     features: [
-      "Smart NID KYC verification with local Tesseract OCR for automatic national ID extraction",
-      "Secure 4-digit transaction PIN protection with OTP two-factor verification (2FA)",
-      "Tap-to-reveal privacy wallet balance card with smooth interactive animation",
-      "Real-time Islamic prayer times tracker (Fajr, Dhuhr, Asr, Maghrib, Isha) tailored for Bangladesh",
-      "Drive and regular telecom packs engine supporting GP, Robi, Banglalink, Airtel & Teletalk",
-      "Smart operator prefix detection (auto-matching 017/018/019/016/015 phone numbers)",
-      "Automated MFS Add Money via bKash, Nagad, Rocket & Upay with instant TrxID SMS listener matching",
-      "Double-entry wallet ledger statement with live order pipeline & auto-refund architecture",
+      "Wallet top-up by bKash, Nagad, Rocket or Upay, auto-credited when the TrxID and amount match a forwarded payment SMS",
+      "Drive offers and recharge for GP, Robi, Banglalink, Airtel and Teletalk, with operator detection from the number",
+      "PIN on every purchase; email OTP for registration and PIN reset, hashed and rate-limited",
+      "Atomic wallet debits and an order pipeline with automatic refunds when an order fails",
+      "Real-time admin alerts over Socket.IO and Telegram, plus SMS-based auto-completion of recharges",
+      "Self-service account deletion that erases personal data and keeps anonymised accounting records",
+      "Remote config from GitHub, so the API host, version and forced updates change without a new APK",
+      "Bangla/English UI with a dark landing site built in Next.js, GSAP and Lenis",
     ],
-    live: "https://github.com/imamhossenbu/drive-offer-customer-app",
+    live: "https://imamhossenbu.github.io/alokito-telecom-website/",
     github: {
       frontend: "https://github.com/imamhossenbu/drive-offer-customer-app",
+      backend: "https://github.com/imamhossenbu/alokito-telecom-backend",
     },
     featured: true,
   },

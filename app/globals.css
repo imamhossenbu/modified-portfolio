@@ -4072,6 +4072,31 @@ pre,
   color: var(--foreground-muted);
 }
 
+/* Covers are device mock-ups with their own frame: drop ours so it isn't doubled. */
+.browser-frame {
+  transition:
+    border-color 0.4s ease,
+    background-color 0.4s ease;
+}
+
+.browser-frame-bar {
+  transition:
+    height 0.4s ease,
+    opacity 0.3s ease,
+    border-color 0.4s ease;
+}
+
+.browser-frame.is-bare {
+  border-color: transparent;
+  background: transparent;
+}
+
+.browser-frame.is-bare .browser-frame-bar {
+  height: 0;
+  opacity: 0;
+  border-bottom-color: transparent;
+}
+
 .browser-frame-screen {
   position: relative;
   aspect-ratio: 16 / 10;

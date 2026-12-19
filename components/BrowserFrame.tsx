@@ -3,6 +3,8 @@ type BrowserFrameProps = {
   url?: string;
   children: React.ReactNode;
   className?: string;
+  /** Hide the window chrome, for images that are already a device mock-up. */
+  bare?: boolean;
 };
 
 /** Screenshot holder styled as a minimal browser window. */
@@ -10,10 +12,11 @@ export default function BrowserFrame({
   url,
   children,
   className = "",
+  bare = false,
 }: BrowserFrameProps) {
   return (
-    <div className={`browser-frame ${className}`}>
-      <div className="browser-frame-bar">
+    <div className={`browser-frame ${bare ? "is-bare" : ""} ${className}`}>
+      <div className="browser-frame-bar" aria-hidden={bare || undefined}>
         <span className="browser-frame-dots">
           <i />
           <i />
