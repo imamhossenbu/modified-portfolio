@@ -2382,6 +2382,53 @@ pre,
   transform-origin: left center;
 }
 
+/* Quick loader (refresh / deep link): only the mark and a line, the full intro is hidden */
+.preloader-quick {
+  display: none;
+}
+
+html[data-boot="quick"] .preloader > :not(.preloader-quick) {
+  display: none;
+}
+
+html[data-boot="quick"] .preloader-quick {
+  position: absolute;
+  inset: 0 0 8vh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 18px;
+}
+
+.preloader-quick-mark {
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.preloader-quick-mark b {
+  color: #ff5a1f;
+}
+
+.preloader-quick-line {
+  display: block;
+  width: 120px;
+  height: 2px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: rgba(250, 250, 250, 0.14);
+}
+
+.preloader-quick-line i {
+  display: block;
+  height: 100%;
+  background: #ff5a1f;
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
 /* ---------- Hero ---------- */
 
 .hero-x {

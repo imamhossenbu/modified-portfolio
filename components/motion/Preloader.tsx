@@ -20,6 +20,16 @@ const LOG = [
   { at: 90, prompt: "✓", text: "ready — welcome" },
 ];
 
+/** sessionStorage key: set once the full intro has started in this tab. */
+const INTRO_KEY = "imam:intro";
+
+/**
+ * Runs inline before the page paints (see app/layout.tsx) and picks the loader:
+ * the full terminal intro on the first visit to the home page in this tab, a quick
+ * one on refreshes and on deep links. CSS keys off html[data-boot].
+ */
+export const BOOT_SCRIPT = `try{var s=sessionStorage,q=s.getItem("${INTRO_KEY}")||location.pathname.replace(/\\/$/,"")!=="";document.documentElement.dataset.boot=q?"quick":"full";s.setItem("${INTRO_KEY}","1")}catch(e){document.documentElement.dataset.boot="full"}`;
+
 const announceDone = () => {
   document.documentElement.dataset.preloader = "done";
   window.dispatchEvent(new Event(PRELOADER_EVENT));
@@ -66,6 +76,27 @@ export default function Preloader() {
       return () => cancelAnimationFrame(frame);
     }
 
+    // Refresh / deep link: a short mark-and-line loader, then the same curved lift.
+    if (document.documentElement.dataset.boot === "quick") {
+      const ctx = gsap.context(() => {
+        gsap
+          .timeline({ defaults: { ease: "power3.out" } })
+          .fromTo(".preloader-quick-mark", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35 })
+          .fromTo(".preloader-quick-line i", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power2.inOut" }, 0.1)
+          .to(".preloader-quick", { opacity: 0, duration: 0.2, ease: "power2.in" })
+          .to(root, {
+            yPercent: -100,
+            duration: 0.6,
+            ease: "power4.inOut",
+            onStart: () => {
+              gsap.delayedCall(0.2, announceDone);
+            },
+            onComplete: () => setFinished(true),
+          });
+      }, root);
+      return () => ctx.revert();
+    }
+
     const progress = { value: 0 };
     const totalChars = NAME.join("").length;
     let frame = 0;
@@ -106,13 +137,13 @@ export default function Preloader() {
       tl.fromTo(
         ".preloader-fade",
         { opacity: 0, y: 14 },
-        { opacity: 1, y: 0, duration: 0.6, stagger: 0.07 },
+        { opacity: 1, y: 0, duration: 0.45, stagger: 0.05 },
       )
         .to(
           progress,
           {
             value: 100,
-            duration: 2.6,
+            duration: 1.3,
             ease: "power2.inOut",
             onUpdate: render,
           },
@@ -121,17 +152,17 @@ export default function Preloader() {
         .to(".preloader-fade", {
           opacity: 0,
           y: -18,
-          duration: 0.45,
-          stagger: 0.04,
+          duration: 0.3,
+          stagger: 0.03,
           ease: "power3.in",
-          delay: 0.2,
+          delay: 0.1,
         })
         .to(root, {
           yPercent: -100,
-          duration: 0.95,
+          duration: 0.8,
           ease: "power4.inOut",
           onStart: () => {
-            gsap.delayedCall(0.3, announceDone);
+            gsap.delayedCall(0.25, announceDone);
           },
           onComplete: () => setFinished(true),
         });
@@ -197,6 +228,15 @@ export default function Preloader() {
       </div>
 
       <span className="preloader-bar" />
+
+      <div className="preloader-quick">
+        <span className="preloader-quick-mark">
+          Imam<b>.</b>
+        </span>
+        <span className="preloader-quick-line">
+          <i />
+        </span>
+      </div>
     </div>
   );
 }

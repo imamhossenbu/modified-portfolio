@@ -13,7 +13,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 import FloatingCTA from "@/components/FloatingCTA";
 import { Toaster } from "react-hot-toast";
 import { site } from "@/lib/site";
-import Preloader from "@/components/motion/Preloader";
+import Preloader, { BOOT_SCRIPT } from "@/components/motion/Preloader";
 
 // Display: characterful grotesque for headings. Body: neutral, very legible.
 const display = Bricolage_Grotesque({
@@ -137,6 +137,7 @@ export default function RootLayout({
       className={`${display.variable} ${body.variable} ${mono.variable} h-full antialiased`}
     >
       <body className="min-h-full" suppressHydrationWarning>
+        <script dangerouslySetInnerHTML={{ __html: BOOT_SCRIPT }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
