@@ -6249,6 +6249,25 @@ pre,
     display: inline-flex;
   }
 
+  /* Cards fade out at the edges instead of being cut off sharply.
+     The fade widths come from About.tsx as the timeline scrolls. */
+  .edu-x-viewport {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      #000 var(--edu-fade-l, 0px),
+      #000 calc(100% - var(--edu-fade-r, 48px)),
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      #000 var(--edu-fade-l, 0px),
+      #000 calc(100% - var(--edu-fade-r, 48px)),
+      transparent 100%
+    );
+  }
+
   .edu-x-track {
     flex-direction: row;
     gap: 24px;

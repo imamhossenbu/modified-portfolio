@@ -149,6 +149,11 @@ export default function About() {
               if (barRef.current) {
                 barRef.current.style.transform = `scaleX(${self.progress})`;
               }
+              // Fade an edge only while there are cards hidden past it
+              const fade = Math.min(56, Math.max(24, edu.clientWidth * 0.03));
+              const p = self.progress;
+              edu.style.setProperty("--edu-fade-l", `${fade * Math.min(1, p * 8)}px`);
+              edu.style.setProperty("--edu-fade-r", `${fade * Math.min(1, (1 - p) * 8)}px`);
             },
           },
         });
@@ -275,24 +280,26 @@ export default function About() {
             </span>
           </div>
 
-          <div ref={trackRef} className="edu-x-track">
-            {education.map((item, index) => (
-              <article key={item.degree} className="edu-x-card">
-                <div className="edu-x-top">
-                  <p className="edu-x-when">
-                    <i>0{index + 1}</i>
-                    {item.year}
-                  </p>
-                  <span className="edu-x-year" aria-hidden="true">
-                    {item.start}
-                  </span>
-                </div>
+          <div className="edu-x-viewport">
+            <div ref={trackRef} className="edu-x-track">
+              {education.map((item, index) => (
+                <article key={item.degree} className="edu-x-card">
+                  <div className="edu-x-top">
+                    <p className="edu-x-when">
+                      <i>0{index + 1}</i>
+                      {item.year}
+                    </p>
+                    <span className="edu-x-year" aria-hidden="true">
+                      {item.start}
+                    </span>
+                  </div>
 
-                <h4>{item.degree}</h4>
-                <p className="edu-x-inst">{item.institute}</p>
-                <p className="edu-x-details">{item.details}</p>
-              </article>
-            ))}
+                  <h4>{item.degree}</h4>
+                  <p className="edu-x-inst">{item.institute}</p>
+                  <p className="edu-x-details">{item.details}</p>
+                </article>
+              ))}
+            </div>
           </div>
 
           <div className="edu-x-progress" aria-hidden="true">
